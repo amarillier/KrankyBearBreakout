@@ -1,0 +1,11 @@
+Release notes
+
+0.1.NEXT
+- nothing specific planned for now
+- attempting better active display / mouse location for opening the game at launch on the current display
+- possible iPhone and Android builds (README for sideloading notes)
+- Hotkey / Bosskey Ctrl Z to pause and hide
+
+0.1.0 
+- initial checkin
+- Windows, Linux and MacOS Breakout game
